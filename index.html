@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajadores Empresa</title>
+</head>
+<body>
+    <script type="module">
+        import cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+        new cEmpresa();
+    </script>
+    <div id="body">
+        <section id="trabajador" hidden>
+            <div>
+                <h4>Trabajadores Empresa</h4>
+            </div>
+            <div>
+                <label>Nombre:
+                    <input type="text" id="trabajador_inNombre" placeholder="Ej: José">
+                </label>
+            </div>
+            <div>
+                <label>Horas Regulares:
+                    <input type="number" id="trabajador_inHorasReg" placeholder="Ej: 35">
+                </label>
+            </div>
+            <div>
+                <label>Horas Extras:
+                    <input type="number" id="trabajador_inHorasExt" placeholder="Ej: 5">
+                </label>
+            </div>
+            <div>
+                <button id="trabajador_btProcesar">Procesar</button>
+                <button id="trabajador_btCancelar">Cancelar</button>
+            </div>
+        </section>
+        <hr>
+        <section>
+        <div>
+            <button id="body_btAgregarTrabajador">Agregar Trabajador</button>
+        </div>
+        <br>
+        <div>
+            Lista de Trabajadores:
+            <br>
+            <span id="body_listaTrabajadores"></span>
+        </div>
+        <br>
+        <div>
+            Monto total de nómina pagada: <span id="body_nominaTotal">0</span>$
+        </div>
+        </section>
+    </div>
+</body>
+</html>

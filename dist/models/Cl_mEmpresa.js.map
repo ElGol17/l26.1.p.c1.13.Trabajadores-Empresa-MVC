@@ -1,0 +1,1 @@
+{"version":3,"file":"Cl_mEmpresa.js","sourceRoot":"","sources":["../../src/models/Cl_mEmpresa.ts"],"names":[],"mappings":"AAEA,MAAM,CAAC,OAAO,OAAO,WAAW;IACpB,WAAW,GAAW,CAAC,CAAC;IAChC;IACA,CAAC;IACD,kBAAkB,CAAC,CAAiB;QAChC,IAAI,CAAC,WAAW,IAAI,CAAC,CAAC,OAAO,EAAE,CAAC;IACpC,CAAC;IACD,IAAI,UAAU;QACV,OAAO,IAAI,CAAC,WAAW,CAAC;IAC5B,CAAC;CACJ"}
